@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operator Example</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>JavaScript Operator</h2>
+    <form>
+      <label>Enter Number 1</label>
+      <input type="text" id="num1" /><br /><br />
+
+      <label>Enter Number 2</label>
+      <input type="text" id="num2" /><br /><br />
+
+      <button type="button" onclick="calculate ()">Show results</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+      function calculate() {
+        let a = parseInt(document.getElementById("num1").value);
+        let b = parseInt(document.getElementById("num2").value);
+        let output = "";
+
+        output += "1. Addition : " + (a + b) + "<br>";
+        output += "2. Subtraction : " + (a - b) + "<br>";
+        output += "3. Multiplication : " + a * b + "<br>";
+        output += "4. Division : " + a / b + "<br>";
+        output += "5. Modulus : " + (a % b) + "<br>";
+
+        output += "6.Equal ? " + (a == b) + "<br>";
+        output += "7.Greater Than ? " + (a > b) + "<br>";
+
+        output += "10.(a>10 OR b>10): " + (a > 10 || b > 10) + "<br>";
+
+        document.getElementById("result").innerHTML = output;
+      }
+    </script>
+  </body>
+</html>
